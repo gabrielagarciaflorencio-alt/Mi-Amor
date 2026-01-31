@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>💖</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+
+<div class="petals"></div>
+
+<!-- 1 -->
+<div class="card" id="lockScreen">
+  <div class="lock">❤️🔒</div>
+  <p>Haz clic para abrir mi corazón</p>
+</div>
+
+<!-- 2 -->
+<div class="card hidden" id="dateScreen">
+  <h3>♥ Fecha Especial ♥</h3>
+  <input id="dateInput" readonly placeholder="DDMMAAAA">
+
+  <div class="keypad">
+    <button onclick="addNum(1)">1</button>
+    <button onclick="addNum(2)">2</button>
+    <button onclick="addNum(3)">3</button>
+    <button onclick="addNum(4)">4</button>
+    <button onclick="addNum(5)">5</button>
+    <button onclick="addNum(6)">6</button>
+    <button onclick="addNum(7)">7</button>
+    <button onclick="addNum(8)">8</button>
+    <button onclick="addNum(9)">9</button>
+    <button onclick="clearInput()">⌫</button>
+    <button onclick="addNum(0)">0</button>
+    <button class="heartBtn" onclick="checkDate()">❤️</button>
+  </div>
+</div>
+
+<!-- ERROR -->
+<div class="card hidden" id="errorScreen">
+  <h1>Ups…</h1>
+  <div class="emoji">💔</div>
+</div>
+
+<!-- 3 ROSAS -->
+<div class="card hidden" id="roseScreen">
+  <h1>Te amo</h1>
+  <div class="roses">🌹 🌹 🌹</div>
+  <button id="openLetterBtn">Abrir carta 💌</button>
+</div>
+
+<!-- 4 CARTA -->
+<div class="card hidden" id="questionScreen">
+  <p id="questionText">
+    Desde que llegaste a mi vida todo es más bonito 💖<br><br>
+    ¿Quieres ser mi San Valentín?
+  </p>
+
+  <div class="buttons">
+    <button id="yesBtn">Sí 💘</button>
+    <button id="noBtn">No 🙈</button>
+  </div>
+</div>
+
+<!-- FINAL -->
+<div class="card hidden" id="finalScreen">
+  <h1>🎉 TE AMOOOOOO 🎉</h1>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
